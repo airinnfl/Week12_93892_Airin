@@ -41,3 +41,9 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Firebase
+google-services.json
+firebase-adminsdk.json
+firebase-adminsdk*.json
+if670-week12-notificatio-*.json
